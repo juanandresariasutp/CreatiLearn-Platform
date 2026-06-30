@@ -35,8 +35,8 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 2 — Configuración del frontend |
-| Tarea actual | WEB-001 — Crear aplicación Next.js |
-| Próxima tarea recomendada | WEB-002 — Verificar ejecución local |
+| Tarea actual | WEB-003 — Eliminar contenido inicial innecesario |
+| Próxima tarea recomendada | WEB-004 — Configurar metadata inicial |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -268,7 +268,7 @@ chore(project): initialize repository workspace
 
 ## **Creación del proyecto**
 
-- [ ] **WEB-001 — Crear aplicación Next.js**
+- [x] **WEB-001 — Crear aplicación Next.js**
   * Prioridad: P0  
   * Carpeta: `frontend`  
   * Configuración:  
@@ -278,7 +278,7 @@ chore(project): initialize repository workspace
     * ESLint.  
     * Carpeta `src`.  
     * Alias `@`.  
-- [ ] **WEB-002 — Verificar ejecución local**
+- [x] **WEB-002 — Verificar ejecución local**
   * Prioridad: P0  
   * Resultado esperado:  
     * Aplicación disponible en `http://localhost:3000`.  
