@@ -35,8 +35,8 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 1 — Repositorio y configuración general |
-| Tarea actual | SET-009 — Configurar versión de Node |
-| Próxima tarea recomendada | SET-010 — Crear `.editorconfig` |
+| Tarea actual | SET-010 — Crear `.editorconfig` |
+| Próxima tarea recomendada | Fase 2 — Configuración del frontend |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -240,7 +240,7 @@ docs(project): add initial planning documents
     * Scripts generales.  
     * Versión privada.  
     * Gestor de paquetes.  
-- [ ] **SET-009 — Configurar versión de Node**
+- [x] **SET-009 — Configurar versión de Node**
   * Prioridad: P1  
   * Crear uno de los siguientes:  
     * `.nvmrc`  
