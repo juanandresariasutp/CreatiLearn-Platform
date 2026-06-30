@@ -34,9 +34,9 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 
 | Campo | Valor |
 |---|---|
-| Fase actual | Fase 1 — Repositorio y configuración general |
-| Tarea actual | SET-010 — Crear `.editorconfig` |
-| Próxima tarea recomendada | Fase 2 — Configuración del frontend |
+| Fase actual | Fase 2 — Configuración del frontend |
+| Tarea actual | WEB-001 — Crear aplicación Next.js |
+| Próxima tarea recomendada | WEB-002 — Verificar ejecución local |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -116,8 +116,8 @@ Antes de empezar una tarea:
 | Fase | Enfoque | Estado |
 |---|---|---|
 | Fase 0 | Planificación inicial | Completada |
-| Fase 1 | Repositorio y configuración general | En progreso |
-| Fase 2 | Configuración del frontend | Pendiente |
+| Fase 1 | Repositorio y configuración general | Completada |
+| Fase 2 | Configuración del frontend | En progreso |
 | Fase 3 | Configuración del backend | Pendiente |
 | Fase 4 | PostgreSQL y Prisma | Pendiente |
 | Fase 5 | Base común del backend | Pendiente |
@@ -245,7 +245,7 @@ docs(project): add initial planning documents
   * Crear uno de los siguientes:  
     * `.nvmrc`  
     * `.node-version`  
-- [ ] **SET-010 — Crear `.editorconfig`**
+- [x] **SET-010 — Crear `.editorconfig`**
   * Prioridad: P2
 
 ### **Verificación**
