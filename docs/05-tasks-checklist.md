@@ -35,8 +35,8 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 2 — Configuración del frontend |
-| Tarea actual | WEB-003 — Eliminar contenido inicial innecesario |
-| Próxima tarea recomendada | WEB-004 — Configurar metadata inicial |
+| Tarea actual | WEB-006 — Configurar Prettier |
+| Próxima tarea recomendada | WEB-007 — Integrar Prettier con ESLint |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -282,15 +282,15 @@ chore(project): initialize repository workspace
   * Prioridad: P0  
   * Resultado esperado:  
     * Aplicación disponible en `http://localhost:3000`.  
-- [ ] **WEB-003 — Eliminar contenido inicial innecesario**
+- [x] **WEB-003 — Eliminar contenido inicial innecesario**
   * Prioridad: P1  
-- [ ] **WEB-004 — Configurar metadata inicial**
+- [x] **WEB-004 — Configurar metadata inicial**
   * Prioridad: P2  
   * Incluir:  
     * Título provisional.  
     * Descripción.  
     * Idioma.  
-- [ ] **WEB-005 — Crear estructura principal de carpetas**
+- [x] **WEB-005 — Crear estructura principal de carpetas**
   * Prioridad: P1
 
 ```
