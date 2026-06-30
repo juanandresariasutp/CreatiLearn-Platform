@@ -35,8 +35,8 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 1 — Repositorio y configuración general |
-| Tarea actual | SET-001 — Crear el repositorio en GitHub |
-| Próxima tarea recomendada | SET-002 — Clonar el repositorio localmente |
+| Tarea actual | SET-007 — Crear `pnpm-workspace.yaml` |
+| Próxima tarea recomendada | SET-008 — Crear `package.json` en la raíz |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -116,7 +116,7 @@ Antes de empezar una tarea:
 | Fase | Enfoque | Estado |
 |---|---|---|
 | Fase 0 | Planificación inicial | Completada |
-| Fase 1 | Repositorio y configuración general | Pendiente |
+| Fase 1 | Repositorio y configuración general | En progreso |
 | Fase 2 | Configuración del frontend | Pendiente |
 | Fase 3 | Configuración del backend | Pendiente |
 | Fase 4 | PostgreSQL y Prisma | Pendiente |
@@ -206,22 +206,22 @@ docs(project): add initial planning documents
 
 ## **Repositorio**
 
-- [ ] **SET-001 — Crear el repositorio en GitHub**
+- [x] **SET-001 — Crear el repositorio en GitHub**
   * Prioridad: P0  
   * Configuración:  
     * Repositorio público.  
     * README inicial.  
     * Licencia pendiente de decidir.  
     * No incluir secretos.  
-- [ ] **SET-002 — Clonar el repositorio localmente**
+- [x] **SET-002 — Clonar el repositorio localmente**
   * Prioridad: P0  
-- [ ] **SET-003 — Crear rama `develop`**
+- [x] **SET-003 — Crear rama `develop`**
   * Prioridad: P0  
 - [x] **SET-004 — Crear carpeta `docs`**
   * Prioridad: P0  
 - [x] **SET-005 — Agregar los seis documentos de planificación**
   * Prioridad: P0  
-- [ ] **SET-006 — Crear `.gitignore` raíz**
+- [x] **SET-006 — Crear `.gitignore` raíz**
   * Prioridad: P0  
   * Debe ignorar:  
     * `node_modules`  
