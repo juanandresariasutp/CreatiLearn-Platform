@@ -35,8 +35,8 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 1 — Repositorio y configuración general |
-| Tarea actual | SET-007 — Crear `pnpm-workspace.yaml` |
-| Próxima tarea recomendada | SET-008 — Crear `package.json` en la raíz |
+| Tarea actual | SET-009 — Configurar versión de Node |
+| Próxima tarea recomendada | SET-010 — Crear `.editorconfig` |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -231,9 +231,9 @@ docs(project): add initial planning documents
     * logs  
     * archivos del sistema  
     * archivos de VS Code innecesarios  
-- [ ] **SET-007 — Crear `pnpm-workspace.yaml`**
+- [x] **SET-007 — Crear `pnpm-workspace.yaml`**
   * Prioridad: P0  
-- [ ] **SET-008 — Crear `package.json` en la raíz**
+- [x] **SET-008 — Crear `package.json` en la raíz**
   * Prioridad: P1  
   * Debe incluir:  
     * Nombre del workspace.  
