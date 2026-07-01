@@ -34,9 +34,9 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 
 | Campo | Valor |
 |---|---|
-| Fase actual | Fase 2 — Configuración del frontend |
-| Tarea actual | WEB-013 — Configurar fuente principal |
-| Próxima tarea recomendada | WEB-014 — Crear estilos globales iniciales |
+| Fase actual | Fase 3 — Configuración del backend |
+| Tarea actual | API-001 — Crear aplicación NestJS |
+| Próxima tarea recomendada | API-002 — Verificar ejecución local |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -117,8 +117,8 @@ Antes de empezar una tarea:
 |---|---|---|
 | Fase 0 | Planificación inicial | Completada |
 | Fase 1 | Repositorio y configuración general | Completada |
-| Fase 2 | Configuración del frontend | En progreso |
-| Fase 3 | Configuración del backend | Pendiente |
+| Fase 2 | Configuración del frontend | Completada |
+| Fase 3 | Configuración del backend | En progreso |
 | Fase 4 | PostgreSQL y Prisma | Pendiente |
 | Fase 5 | Base común del backend | Pendiente |
 | Fase 6 | Diseño y estructura visual principal | Pendiente |
@@ -350,11 +350,11 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
     * Form.  
 - [x] **WEB-012 — Instalar Lucide React**
   * Prioridad: P2  
-- [ ] **WEB-013 — Configurar fuente principal**
+- [x] **WEB-013 — Configurar fuente principal**
   * Prioridad: P2  
-- [ ] **WEB-014 — Crear estilos globales iniciales**
+- [x] **WEB-014 — Crear estilos globales iniciales**
   * Prioridad: P1  
-- [ ] **WEB-015 — Crear variables visuales base**
+- [x] **WEB-015 — Crear variables visuales base**
   * Prioridad: P2  
   * Incluir:  
     * Colores.  
