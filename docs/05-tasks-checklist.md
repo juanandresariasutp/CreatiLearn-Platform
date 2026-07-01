@@ -35,8 +35,8 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 3 — Configuración del backend |
-| Tarea actual | API-005 — Crear estructura inicial de carpetas |
-| Próxima tarea recomendada | API-006 — Configurar variables de entorno |
+| Tarea actual | API-006 — Configurar variables de entorno |
+| Próxima tarea recomendada | API-007 — Crear `.env.example` |
 | Última actualización | 2026-07-01 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -403,7 +403,7 @@ feat(ui): add base interface components
 /api/v1
 ```
 
-- [ ] **API-005 — Crear estructura inicial de carpetas**
+- [x] **API-005 — Crear estructura inicial de carpetas**
   * Prioridad: P1
 
 ```
