@@ -3,8 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Creati Learn",
-  description:
-    "Plataforma web para crear, gestionar y consumir cursos online.",
+  description: "Plataforma web para crear, gestionar y consumir cursos online.",
 };
 
 export default function RootLayout({

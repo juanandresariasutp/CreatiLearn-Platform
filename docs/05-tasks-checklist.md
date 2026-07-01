@@ -35,8 +35,8 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 2 — Configuración del frontend |
-| Tarea actual | WEB-006 — Configurar Prettier |
-| Próxima tarea recomendada | WEB-007 — Integrar Prettier con ESLint |
+| Tarea actual | WEB-007 — Integrar Prettier con ESLint |
+| Próxima tarea recomendada | WEB-008 — Crear scripts de validación |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -307,7 +307,7 @@ frontend/src/
 └── config/
 ```
 
-- [ ] **WEB-006 — Configurar Prettier**
+- [x] **WEB-006 — Configurar Prettier**
   * Prioridad: P1  
 - [ ] **WEB-007 — Integrar Prettier con ESLint**
   * Prioridad: P1  

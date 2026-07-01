@@ -1,0 +1,17 @@
+node_modules
+.pnpm-store
+
+.next
+dist
+build
+out
+coverage
+
+docs/*.md
+
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+*.log
+.DS_Store
