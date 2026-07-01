@@ -35,8 +35,8 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 2 — Configuración del frontend |
-| Tarea actual | WEB-007 — Integrar Prettier con ESLint |
-| Próxima tarea recomendada | WEB-008 — Crear scripts de validación |
+| Tarea actual | WEB-008 — Crear scripts de validación |
+| Próxima tarea recomendada | WEB-009 — Crear `.env.example` |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -309,7 +309,7 @@ frontend/src/
 
 - [x] **WEB-006 — Configurar Prettier**
   * Prioridad: P1  
-- [ ] **WEB-007 — Integrar Prettier con ESLint**
+- [x] **WEB-007 — Integrar Prettier con ESLint**
   * Prioridad: P1  
 - [ ] **WEB-008 — Crear scripts de validación**
   * Prioridad: P1  
