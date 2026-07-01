@@ -35,8 +35,8 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 2 — Configuración del frontend |
-| Tarea actual | WEB-008 — Crear scripts de validación |
-| Próxima tarea recomendada | WEB-009 — Crear `.env.example` |
+| Tarea actual | WEB-010 — Instalar y configurar shadcn/ui |
+| Próxima tarea recomendada | WEB-011 — Agregar componentes UI base |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -311,7 +311,7 @@ frontend/src/
   * Prioridad: P1  
 - [x] **WEB-007 — Integrar Prettier con ESLint**
   * Prioridad: P1  
-- [ ] **WEB-008 — Crear scripts de validación**
+- [x] **WEB-008 — Crear scripts de validación**
   * Prioridad: P1  
   * Scripts:  
     * `dev`  
@@ -321,7 +321,7 @@ frontend/src/
     * `typecheck`  
     * `format`  
     * `format:check`  
-- [ ] **WEB-009 — Crear `.env.example`**
+- [x] **WEB-009 — Crear `.env.example`**
   * Prioridad: P1
 
 ```
