@@ -35,9 +35,9 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 3 — Configuración del backend |
-| Tarea actual | API-001 — Crear aplicación NestJS |
-| Próxima tarea recomendada | API-002 — Verificar ejecución local |
-| Última actualización | 2026-06-30 |
+| Tarea actual | API-005 — Crear estructura inicial de carpetas |
+| Próxima tarea recomendada | API-006 — Configurar variables de entorno |
+| Última actualización | 2026-07-01 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
 ## Cómo actualizar este tracker
@@ -387,16 +387,16 @@ feat(ui): add base interface components
 
 ## **Creación del proyecto**
 
-- [ ] **API-001 — Crear aplicación NestJS**
+- [x] **API-001 — Crear aplicación NestJS**
   * Prioridad: P0  
   * Carpeta: `backend`.  
-- [ ] **API-002 — Verificar ejecución local**
+- [x] **API-002 — Verificar ejecución local**
   * Prioridad: P0  
   * Resultado esperado:  
     * API disponible en `http://localhost:4000`.  
-- [ ] **API-003 — Cambiar puerto a 4000**
+- [x] **API-003 — Cambiar puerto a 4000**
   * Prioridad: P1  
-- [ ] **API-004 — Configurar prefijo global**
+- [x] **API-004 — Configurar prefijo global**
   * Prioridad: P1
 
 ```
