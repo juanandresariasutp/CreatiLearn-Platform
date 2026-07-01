@@ -35,8 +35,8 @@ Cada tarea deberá revisarse antes de marcarse como completada.
 | Campo | Valor |
 |---|---|
 | Fase actual | Fase 2 — Configuración del frontend |
-| Tarea actual | WEB-010 — Instalar y configurar shadcn/ui |
-| Próxima tarea recomendada | WEB-011 — Agregar componentes UI base |
+| Tarea actual | WEB-013 — Configurar fuente principal |
+| Próxima tarea recomendada | WEB-014 — Crear estilos globales iniciales |
 | Última actualización | 2026-06-30 |
 | Responsable de actualización | Juan Andrés Arias Tascón / Codex |
 
@@ -329,9 +329,9 @@ NEXT_PUBLIC_API_URL=http://localhost:4000/api/v1
 NEXT_PUBLIC_APP_URL=http://localhost:3000
 ```
 
-- [ ] **WEB-010 — Instalar y configurar shadcn/ui**
+- [x] **WEB-010 — Instalar y configurar shadcn/ui**
   * Prioridad: P1  
-- [ ] **WEB-011 — Agregar componentes UI base**
+- [x] **WEB-011 — Agregar componentes UI base**
   * Prioridad: P1  
   * Componentes iniciales:  
     * Button.  
@@ -348,7 +348,7 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
     * Skeleton.  
     * Alert.  
     * Form.  
-- [ ] **WEB-012 — Instalar Lucide React**
+- [x] **WEB-012 — Instalar Lucide React**
   * Prioridad: P2  
 - [ ] **WEB-013 — Configurar fuente principal**
   * Prioridad: P2  
